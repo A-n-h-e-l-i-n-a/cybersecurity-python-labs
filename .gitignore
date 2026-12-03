@@ -18,3 +18,7 @@ env/
 # Чутливі дані ЛР1 (хеші паролів і журнал входів)
 labs/lab01/data/users.csv
 labs/lab01/data/log.json
+
+# Результати роботи ЛР2
+labs/lab02/data/*.json
+labs/lab02/data/*.log
